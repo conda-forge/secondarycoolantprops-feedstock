@@ -1,13 +1,13 @@
 {% set name = "secondarycoolantprops" %}
-{% set version = "1.3" %}
+{% set version = "1.6" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 208edf1256b44267577d9aaf023e7ee34cc3f0d764379282427a0e8883dbc236
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: e748452a2f1813fe2b995c966e5f9e1be25e690f77f247b87c2df69162e37877
 
 build:
   entry_points:
